@@ -10,4 +10,4 @@
 - Total data nasional berbeda 670 kasus dari jumlah provinsi, sehingga dashboard memakai data provinsi
 
 ## Sumber data
-[isi link tempat kamu mengunduh CSV]
+https://drive.google.com/file/d/12eW9xL46dWVLD4g19ARnDXaiD3VS4O4z/view?usp=sharing
